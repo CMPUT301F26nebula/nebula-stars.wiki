@@ -1,1 +1,72 @@
-asdf
+Below is the template for CRC cards, just copy and paste:
+
+### Class: `ABC`
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| • detail1<br>• detail2<br>• detail3 | • `collab1`<br>• `collab2`<br>• `collab3` |
+
+
+**To-Do (feel free to add more):**
+
+* ~~Campsite~~
+
+* ~~Reservation~~
+
+* ~~WaitingList~~
+
+* ~PoolingSystem~
+
+* ~Notification~
+
+* ~AvailabilitySchedule~
+
+* ~~QRCodeHandler~~
+
+* FirebaseDB
+
+* Entrant
+
+* CampsiteOwner
+
+* Admin
+
+* UserProfile
+
+* ImageUpload
+
+* Geolocation
+
+### Class: `Campsite`
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| • Holds campsite data (title, price, capacity, cancellation policy, rules)<br>• Associate the campsite with its owner and geolocation <br>• Manage promotional imagery and QR access codes<br>• Manage booking availability and active waiting lists | • `Reservation`<br>• `WaitingList`<br>• `FirebaseDB`<br>• `AvailabilitySchedule`<br>• `QRCodeHandler`<br>• `CampsiteOwner`<br>• `ImageUpload`<br>• `Geolocation` |
+
+### Class: `Reservation`
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| • Stores reservation details (reservation ID, scheduled time/date)<br>• Link the booking to a specific campsite and entrant/user<br>• Tracks and updates invite status (invited, accepted/declined, cancelled, etc)<br>• Allows campsite owner to access the final list of reservations | • `Campsite`<br>• `PoolingSystem`<br>• `Notification`<br>• `AvailabilitySchedule`<br>• `FirebaseDB`<br>• `Entrant`<br>• `CampsiteOwner` |
+
+### Class: `WaitingList`
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| • Tracks entrants that are interested in reserving a campsite<br>• Tracks the registration timeframe (cannot join waitlist after a certain block of time)<br>• Provide entrants to the pooling system<br>• Provide total number of waiting entrants to campsite owner | • `Campsite`<br>• `PoolingSystem`<br>• `AvailabilitySchedule`<br>• `FirebaseDB`<br>• `Entrant`<br>• `CampsiteOwner`|
+
+### Class: `PoolingSystem`
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| • Receives all entrants from WaitingList and selects _N_ randomly based on capacity <br>• Sends reservation invites to the chosen entrants<br>• Ensures all available slots are full (i.e. if an entrant declines, pick another entrant)| • `Reservation`<br>• `WaitingList`<br>• `Notification`<br>• `FirebaseDB`<br>• `Entrant` |
+
+### Class: `Notification`
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| • Holds message content (title, body, timestamp, recipient)<br>• Sends alerts (push, in-app, or system notices) to the user's device/profile | • `PoolingSystem`<br>• `Reservation`<br>• `FirebaseDB`<br>• `Entrant` |
+
+### Class: `AvailabilitySchedule`
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| • Maintains a calendar view of availability for their campsite set by campsite owner<br>• Displays open dates and booking slots for entrants<br>• Allows chosen entrants to select which timeslot they would like to reserve on a first-come first-serve basis<br>• Updates slot status (open, booked/full)| • `Campsite`<br>• `Reservation`<br>• `PoolingSystem`<br>• `FirebaseDB`<br>• `Entrant`<br>• `CampsiteOwner` |
+
+### Class: `QRCodeHandler`
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| • Generates a QR code<br>• Decodes details from a scanned QR code<br>• Directs user to the campsite details that provides the option for the user to join the waiting list | • `Campsite`<br>• `WaitingList`<br>• `Entrant`<br>• `CampsiteOwner` |
