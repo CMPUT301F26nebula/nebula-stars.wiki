@@ -95,3 +95,10 @@ Below is the template for CRC cards, just copy and paste:
  | :--- | :--- |
  | • Maintains administrator information and associated user profile<br>• Reviews and manages user accounts and permissions<br>• Reviews campsite listings and removes inappropriate content<br>• Monitors reservations and waiting lines for policy violations<br>• Manages reported issues and enforces application rules | • `Userprofile`<br>• `Entrant`<br>• `CampsiteOwner`<br>• `Campsite`<br>• `Reservation`<br>• `WaitingList`<br>• `FirebaseDB` |
 
+
+### Class: `UserProfile`
+ | Responsibilities | Collaborators |
+ | :--- | :--- |
+ | • Stores user information such as user id, name, email, and contact details<br>• 
+
+
