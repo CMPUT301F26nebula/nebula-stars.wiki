@@ -76,3 +76,10 @@ Below is the template for CRC cards, just copy and paste:
  | Responsibilities | Collaborators |
  | :--- | :--- |
  | • Stores and retrieves campsite information<br>• Saves and updates reservation details<br>• Manages waiting list and data entrant registrations<br>• Stores and retrieves user profile information<br>• Synchronizes campsite availability and reservation status | • `Campsite`<br>• `Reservation`<br>• `Waitinglist`<br>• `Entrant`<br>• `Userprofile`<br>• `AvailabilitySchedule` |
+
+
+### Class: `Entrant`
+ | Responsibilities | Collaborators |
+ | :--- | :--- |
+ | • Maintains entrant information and associated user profile<br>• Joins or leaves campsite waiting lists<br>• Receives and responds to reservation invitations<br>• Selects available booking times after being chosen<br>• Tracks current reservations status | • `Userprofile`<br>• `Waitinglist`<br>• `Campsite`<br>• `Reservation`<br>• `Notification`<br>• `Availabilityschedule`<br>• `FirebaseDB` |
+
