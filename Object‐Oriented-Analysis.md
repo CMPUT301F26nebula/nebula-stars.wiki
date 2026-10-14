@@ -70,3 +70,9 @@ Below is the template for CRC cards, just copy and paste:
 | Responsibilities | Collaborators |
 | :--- | :--- |
 | • Generates a QR code<br>• Decodes details from a scanned QR code<br>• Directs user to the campsite details that provides the option for the user to join the waiting list | • `Campsite`<br>• `WaitingList`<br>• `Entrant`<br>• `CampsiteOwner` |
+
+
+### Class: 'FirebaseDB'
+ | Responsibilities | Collaborators |
+ | :--- | :--- |
+ | • Stores and retrieves campsite information<br>• Saves and updates reservation details<br>• Manages waiting list and data entrant registrations<br>• Stores and retrieves user profile information<br>• Synchronizes campsite availability and reservation status | • 'Campsite'<br>• 'Reservation'<br>• 'Waitinglist'<br>• 'Entrant'<br>• 'Userprofile'<br>• 'AvailabilitySchedule' |
