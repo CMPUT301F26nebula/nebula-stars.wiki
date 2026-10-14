@@ -84,7 +84,7 @@ Below is the template for CRC cards, just copy and paste:
  | • Maintains entrant information and associated user profile<br>• Joins or leaves campsite waiting lists<br>• Receives and responds to reservation invitations<br>• Selects available booking times after being chosen<br>• Tracks current reservations status | • `Userprofile`<br>• `Waitinglist`<br>• `Campsite`<br>• `Reservation`<br>• `Notification`<br>• `Availabilityschedule`<br>• `FirebaseDB` |
 
 
-### Class: `Entrant`
+### Class: `CampsiteOwner`
  | Responsibilities | Collaborators |
  | :--- | :--- |
  | • Maintains campsite owner information and associated user profile<br>• Creates, edits, and manages campsite listings<br>• Sets campsite availability, booking capacity, and reservation rules<br>• Views waiting lists and monitors entrant registrations<br>• Reviews confirmed reservations and manages campsite bookings<br>• Uploads promotional images and manages campsite QR codes | • `UserProfile`<br>• `Campsite`<br>• `AvailabilitySchedule`<br>• `WaitingList`<br>• `Reservation`<br>• `ImageUpload`<br>• `OQCodehandler`<br>• `FirebaseDB` |
