@@ -22,19 +22,19 @@ Below is the template for CRC cards, just copy and paste:
 
 * ~~QRCodeHandler~~
 
-* FirebaseDB
+* ~~FirebaseDB~~
 
-* Entrant
+* ~~Entrant~~
 
-* CampsiteOwner
+* ~~CampsiteOwner~~
 
-* Admin
+* ~~Admin~~
 
-* UserProfile
+* ~~UserProfile~~
 
-* ImageUpload
+* ~~ImageUpload~~
 
-* Geolocation
+* ~~Geolocation~~
 
 ### Class: `Campsite`
 | Responsibilities | Collaborators |
