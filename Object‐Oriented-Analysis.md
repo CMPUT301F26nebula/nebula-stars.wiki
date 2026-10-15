@@ -99,6 +99,6 @@ Below is the template for CRC cards, just copy and paste:
 ### Class: `UserProfile`
  | Responsibilities | Collaborators |
  | :--- | :--- |
- | • Stores user information such as user id, name, email, and contact details<br>• 
+ | • Stores user information such as user id, name, email, and contact details<br>• Maintains user account preferences and notification settings<br>• Associates users with their roles (entrant, campsite owner, or administrator)<br>• Allows users to view and update their profile information<br>• Maintains account information needed for reservations and campsite management | • `Entrant`<br>• `CampsiteOwner`<br>• `Admin`<br>• `Reservation`<br>• `Notification`<br>• `FirebaseDB` |
 
 
