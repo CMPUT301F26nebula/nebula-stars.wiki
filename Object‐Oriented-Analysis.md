@@ -108,5 +108,10 @@ Below is the template for CRC cards, just copy and paste:
  | • Allows campsite owners to select and upload images for campsite listings<br>• Validates image file types and sizes before uploading<br>• Stores uploaded images and associates them with the correct campsite<br>• Retrieves campsite images for display in the application<br>• Allows campsite owners to replace or delete existing images | • `CampsiteOwner` <br>• `Campsite`<br>• `FirebaseDB` |
 
 
+### Class: `Geolocation`
+ | Responsibilities | Collaborators |
+ | :--- | :--- |
+ | • Stores geographical coordinates (latitude and longitude) for each campsite<br>• Associates location information with the correct campsite<br>• Allows users to view campsite locations on a map<br>• Calculates distances between user locations and campsites<br>• Supports searching for campsites based on geographical location | • `Campsite`<br>• `Entrant`<br>• `CampsiteOwner`<br>• `FirebaseDB` |
+
 
 
