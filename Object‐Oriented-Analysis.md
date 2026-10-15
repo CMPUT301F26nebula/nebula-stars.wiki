@@ -102,3 +102,11 @@ Below is the template for CRC cards, just copy and paste:
  | • Stores user information such as user id, name, email, and contact details<br>• Maintains user account preferences and notification settings<br>• Associates users with their roles (entrant, campsite owner, or administrator)<br>• Allows users to view and update their profile information<br>• Maintains account information needed for reservations and campsite management | • `Entrant`<br>• `CampsiteOwner`<br>• `Admin`<br>• `Reservation`<br>• `Notification`<br>• `FirebaseDB` |
 
 
+### Class: `ImageUpload`
+ | Responsibilities | Collaborators |
+ | :--- | :--- |
+ | • Allows campsite owners to select and upload images for campsite listings<br>• Validates image file types and sizes before uploading<br>• Stores uploaded images and associates them with the correct campsite<br>• Retrieves campsite images for display in the application<br>• Allows campsite owners to replace or delete existing images | • `CampsiteOwner` <br>• `Campsite`<br>• `FirebaseDB` |
+
+
+
+
