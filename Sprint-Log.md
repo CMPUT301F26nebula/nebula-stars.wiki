@@ -1,7 +1,11 @@
 # Sprint 1
-- Amy: Kanban board/issues
+**Amy** 
+- Kanban board/issues
 
 # Sprint 2:
-- Amy: Model setup, firebase setup and integration, image uploader
+**Amy**
+- Model setup
+- Firebase setup and integration
+- Image uploader backend
 
 # Sprint 3
