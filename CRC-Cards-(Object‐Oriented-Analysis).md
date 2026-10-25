@@ -50,7 +50,7 @@
 ### Class: `CampsiteOwner`
  | Responsibilities | Collaborators |
  | :--- | :--- |
- | • Maintains campsite owner information and associated user profile<br>• Creates, edits, and manages campsite listings<br>• Sets campsite availability, booking capacity, and reservation rules<br>• Views waiting lists and monitors entrant registrations<br>• Reviews confirmed reservations and manages campsite bookings<br>• Uploads promotional images and manages campsite QR codes | • `UserProfile`<br>• `Campsite`<br>• `AvailabilitySchedule`<br>• `WaitingList`<br>• `Reservation`<br>• `ImageUpload`<br>• `OQCodehandler`<br>• `FirebaseDB` |
+ | • Maintains campsite owner information and associated user profile<br>• Creates, edits, and manages campsite listings<br>• Sets campsite availability, booking capacity, and reservation rules<br>• Views waiting lists and monitors entrant registrations<br>• Reviews confirmed reservations and manages campsite bookings<br>• Uploads promotional images and manages campsite QR codes | • `UserProfile`<br>• `Campsite`<br>• `AvailabilitySchedule`<br>• `WaitingList`<br>• `Reservation`<br>• `ImageUpload`<br>• `QRCodeHandler`<br>• `FirebaseDB` |
 
 
 ### Class: `Admin`
