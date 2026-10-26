@@ -9,3 +9,6 @@
 - Image uploader backend
 
 # Sprint 3
+**Kaiwen**
+- Added displaying campsites in Firebase to the app
+- Added the ability to search campsites
