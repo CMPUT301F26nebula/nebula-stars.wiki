@@ -19,3 +19,9 @@
 - Added displaying campsites in Firebase to the app
 - Added the ability to search campsites
 - Fixed typos in the CRC cards
+
+**Cameron**
+- Created deviceID system
+- Created edit profile screen
+- Added delete profile option
+- Added forced sign up on first open
