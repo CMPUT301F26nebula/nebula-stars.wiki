@@ -5,7 +5,7 @@
 **Kady**
 - Kanban board/issues
 
-# Sprint 2:
+# Sprint 2
 **Amy**
 - Model setup
 - Firebase setup and integration
