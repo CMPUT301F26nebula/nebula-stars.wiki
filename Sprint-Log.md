@@ -14,10 +14,6 @@
 # Sprint 3
 **Amy**
 - Further model redesigns and bug fixes
-- CRC card update to reflect current state of model
-- Designed and built rough version of campsite uploader (US02.01.01, US02.01.02, US02.02.03)
-- Designed and built rough version of lottery uploader (US02.02.01, US02.02.02, US02.02.05, US02.02.06, US02.02.07)
-- Added geolocation picker and image gallery components
 
 **Kady**
 - Added Nav/host and basic page layout for campsites
@@ -32,3 +28,10 @@
 - Created edit profile screen
 - Added delete profile option
 - Added forced sign up on first open
+
+# Sprint 4
+**Amy**
+- CRC card update to reflect current state of model
+- Designed and built rough version of campsite uploader (US02.01.01, US02.01.02, US02.02.03)
+- Designed and built rough version of lottery uploader (US02.02.01, US02.02.02, US02.02.05, US02.02.06, US02.02.07)
+- Added geolocation picker and image gallery components
