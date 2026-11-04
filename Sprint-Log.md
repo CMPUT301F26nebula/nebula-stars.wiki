@@ -38,8 +38,8 @@
 - Added geolocation picker and image gallery components
 
 **Cameron**
--Added settings screen with become owner and admin options (become admin will change in the future)
--Added User list screen for admins
--Added ban owner function to UserRepository and used it in admin user list screen
--Added delete user to Admin user list screen
--Created function with ban owner and remove campsite buttons to be implemented in expanded campsite screen for Admins
+- Added settings screen with become owner and admin options (become admin will change in the future)
+- Added User list screen for admins
+- Added ban owner function to UserRepository and used it in admin user list screen
+- Added delete user to Admin user list screen
+- Created function with ban owner and remove campsite buttons to be implemented in expanded campsite screen for Admins
