@@ -43,3 +43,13 @@
 - Added ban owner function to UserRepository and used it in admin user list screen
 - Added delete user to Admin user list screen
 - Created function with ban owner and remove campsite buttons to be implemented for Admins in expanded campsite screen
+
+**Jules**
+- Created ReservationRepository with get/add/delete from database
+- Created reservations calendar screen with placeholder graphics
+- Created reservation details dialogue that redirects from the calendar screen
+- Added button for the user to leave a reservation (deletes from database)
+- Created generic "Loading..." text
+- Created generic confirmation popup
+- Added singleton object for global access to databaseRepository objects
+- Created basic signaller to allow reservationRepository to notify the calendar display to recompose on reservation add/delete
