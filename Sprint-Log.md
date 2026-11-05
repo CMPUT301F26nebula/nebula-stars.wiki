@@ -53,3 +53,8 @@
 - Created generic confirmation popup
 - Added singleton object for global access to databaseRepository objects
 - Created basic signaller to allow reservationRepository to notify the calendar display to recompose on reservation add/delete
+
+**Kaiwen**
+- Updated Campsite Search page
+- Redesigned various buttons, search bar, consistent UI colors
+- Made Firebase images display on Campsite cards
