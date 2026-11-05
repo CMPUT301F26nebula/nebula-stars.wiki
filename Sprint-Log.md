@@ -58,3 +58,10 @@
 - Updated Campsite Search page
 - Redesigned various buttons, search bar, consistent UI colors
 - Made Firebase images display on Campsite cards
+
+**Anthony**
+-Created OR code feature 
+-Created separate OR code display screen
+-Integrated the new screen into our existing navigation system
+-Added a view QR code button to the campsite editing screen
+
