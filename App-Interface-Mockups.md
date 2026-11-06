@@ -1,4 +1,3 @@
-
-<img width="6002" alt="Page Definitions" src="https://github.com/user-attachments/assets/91b752d1-c2c3-44b8-a08b-d6d485c5278e" />
-<img width="8352" alt="User Actions" src="https://github.com/user-attachments/assets/ea83e084-3a6f-42a2-9414-096825d64ea5" />
-<img width="4254" alt="Owner:Admin Actions" src="https://github.com/user-attachments/assets/c52f6793-fcb8-462f-b45c-7e2e4846785c" />
+<img width="6002" height="5979" alt="mockups" src="https://github.com/user-attachments/assets/bf16a42b-95b9-46e5-9389-a680ec8cfd17" />
+<img width="4176" height="5721" alt="storyboardA" src="https://github.com/user-attachments/assets/e1740a06-85c9-401f-8810-911046b2be52" />
+<img width="2126" height="5378" alt="storyboardB" src="https://github.com/user-attachments/assets/d59655a4-e793-4566-8689-659a61b40cdf" />
