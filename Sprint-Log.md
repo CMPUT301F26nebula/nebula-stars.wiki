@@ -72,5 +72,6 @@
 - Successfully built and launched the updated application 
 
 **Kady**
+- Retouched Calendar 
 - Overhauled Homescreen
 - A little fixing stuff
