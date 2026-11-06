@@ -70,6 +70,8 @@
 - Integrated campsite IDs into QR code generation
 - Resolved merge conflicts in StarApp.kt and UpdateCampsiteScreen.kt
 - Successfully built and launched the updated application 
+- Created a plantUML class diagram documenting campsite management, lottery management, repositories, QR code components, calendar utilities and related UI components 
+- Exported the diagram as an SVG and published it on GitHub wiki 
 
 **Kady**
 - Retouched Calendar 
