@@ -43,6 +43,8 @@
 - Added ban owner function to UserRepository and used it in admin user list screen
 - Added delete user to Admin user list screen
 - Created function with ban owner and remove campsite buttons to be implemented for Admins in expanded campsite screen
+- Created the expanded campsite details screen with implemented admin ban and delete buttons, entrant join/leave lottery, and owner edit and view entrants buttons.
+- Created the owner view entrant screen.
 
 **Jules**
 - Created ReservationRepository with get/add/delete from database
