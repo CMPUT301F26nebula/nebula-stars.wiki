@@ -69,3 +69,6 @@
 - Resolved merge conflicts in StarApp.kt and UpdateCampsiteScreen.kt
 - Successfully built and launched the updated application 
 
+**Kady**
+- Overhauled Homescreen
+- A little fixing stuff
