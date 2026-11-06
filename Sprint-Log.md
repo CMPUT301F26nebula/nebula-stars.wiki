@@ -61,6 +61,7 @@
 - Updated Campsite Search page
 - Redesigned various buttons, search bar, consistent UI colors
 - Made Firebase images display on Campsite cards
+- Created UML class diagrams
 
 **Anthony**
 - Created OR code feature 
