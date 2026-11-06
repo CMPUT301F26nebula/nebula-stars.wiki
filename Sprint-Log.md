@@ -64,4 +64,8 @@
 - Created separate OR code display screen
 - Integrated the new screen into our existing navigation system
 - Added a view QR code button to the campsite editing screen
+- Implemented campsite ownership validation 
+- Integrated campsite IDs into QR code generation
+- Resolved merge conflicts in StarApp.kt and UpdateCampsiteScreen.kt
+- Successfully built and launched the updated application 
 
