@@ -45,6 +45,7 @@
 - Created function with ban owner and remove campsite buttons to be implemented for Admins in expanded campsite screen
 - Created the expanded campsite details screen with implemented admin ban and delete buttons, entrant join/leave lottery, and owner edit and view entrants buttons.
 - Created the owner view entrant screen.
+- Fixed image display bugs that crashed the app
 
 **Jules**
 - Created ReservationRepository with get/add/delete from database
