@@ -59,12 +59,22 @@
 ### Class: `ImageUpload`
  | Responsibilities | Collaborators |
  | :--- | :--- |
- | • Allows campsite owners to select and upload images for campsite listings<br>• Validates image file types and sizes before uploading<br>• Stores uploaded images and associates them with the correct campsite<br>• Retrieves campsite images for display in the application<br>• Allows campsite owners to replace or delete existing images | • `CampsiteOwner` <br>• `Campsite`<br>• `FirebaseDB` |
+ | • Allows campsite owners to select and upload images for campsite listings<br>• Validates image file types and sizes before uploading<br>• Stores uploaded images and associates them with the correct campsite<br>• Retrieves campsite images for display in the application<br>• Allows campsite owners to replace or delete existing images | • `CampsiteOwner` <br>• `Campsite`<br>• `ImageRepository` |
 
 ### Class: `ImageRepository`
 | Responsibilities | Collaborators |
 | :--- | :--- |
 | • Stores Image references in database<br>• Uploads images to Cloud Storage <br>| • `ImageUpload`<br>• `Campsite`<br>|
+
+### Class: `Notification`
+ | Responsibilities | Collaborators |
+ | :--- | :--- |
+ | • Sends messages to users<br>• Navigates user directly to required actions<br>| • `NotificationRepository` <br>• `UserProfile`<br> |
+
+### Class: `NotificationRepository`
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| • Stores Notification references in database<br> • Sends push notifications<br>| • `Notification`<br>• `UserRepository`<br>|
 
 
 ### Class: `Geolocation`
