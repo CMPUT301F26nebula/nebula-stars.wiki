@@ -79,3 +79,11 @@
 - Retouched Calendar 
 - Overhauled Homescreen
 - A little fixing stuff
+
+# Sprint 5
+**Amy**
+- Set up Firebase Functions integration
+- Added Notifications to database
+- Set up automatic lottery draw
+- Enabled Push Notifications through Firebase Cloud Messaging
+- Added notification toggle in profile settings
