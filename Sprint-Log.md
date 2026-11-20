@@ -82,6 +82,7 @@
 
 # Sprint 5
 **Amy**
+- Added new issues to backlog
 - Set up Firebase Functions integration
 - Added Notifications to database
 - Set up automatic lottery draw
