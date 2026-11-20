@@ -33,8 +33,8 @@
 **Amy**
 - More database tweaks/improvements
 - CRC card update to reflect current state of model
-- Designed and built campsite uploader (US02.01.01, US02.01.02, US02.02.03)
-- Designed and built lottery uploader (US02.02.01, US02.02.02, US02.02.05, US02.02.06, US02.02.07)
+- Designed and built campsite uploader 
+- Designed and built lottery uploader 
 - Added geolocation picker and image gallery components
 
 **Cameron**
