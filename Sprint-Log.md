@@ -95,3 +95,8 @@
 - Entrants can post a rating and optionally a review/comment
 - Admins can remove a rating or review
 - Cleaned up some UIs
+
+**Cameron**
+- Added profile pictures
+- Found the problem with tests
+- Fixed not being banned if actively using app
