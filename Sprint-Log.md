@@ -97,6 +97,7 @@
 - Cleaned up some UIs
 - Added search filter
 - Added search sort
+- Finished 6 backlog tasks in total
 
 **Cameron**
 - Added profile pictures
