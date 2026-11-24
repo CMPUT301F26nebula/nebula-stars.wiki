@@ -88,3 +88,10 @@
 - Set up automatic lottery draw
 - Enabled Push Notifications through Firebase Cloud Messaging
 - Added notification toggle in profile settings
+
+# Sprint 6
+**Kaiwen**
+- Added reviews and ratings:
+- Entrants can post a rating and optionally a review/comment
+- Admins can remove a rating or review
+- Cleaned up some UIs
