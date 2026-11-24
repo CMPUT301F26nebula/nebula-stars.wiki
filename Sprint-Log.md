@@ -95,6 +95,8 @@
 - Entrants can post a rating and optionally a review/comment
 - Admins can remove a rating or review
 - Cleaned up some UIs
+- Added search filter
+- Added search sort
 
 **Cameron**
 - Added profile pictures
