@@ -103,3 +103,6 @@
 - Added profile pictures
 - Found the problem with tests
 - Fixed not being banned if actively using app
+
+**Kady**
+- Added detailed user view
