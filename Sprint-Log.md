@@ -111,3 +111,12 @@
 - Campsite QR code scanning using google code scanner
 - Connected the QR scanner to campsite detail navigation
 - Added 5 automated tests for QR code parsing 
+
+**Jules**
+- Added messages list thats searchable by username
+- Added user to user chats, entrants cannot message other entrants
+- Added admin chat list to view and delete chats
+- Users can now message another user from their profile screen
+- Entrants should no longer be able to view the contact information of other entrants for privacy reasons
+- Refactored name links and profile pictures into their own composable
+- Made accent colour random based on id, so each user/camp etc will have a consistent accent colour
