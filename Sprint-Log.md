@@ -110,6 +110,11 @@
 
 **Kady**
 - Added detailed user view
+- Lottery winning notifications lead to accept/decline screen 
+- Adding declining reservation
+- Added reservation date selector and campsite selector for winning lottery 
+- Adding making reservation from won lottery 
+- Part of the colour refactor
 
 **Anthony**
 - Campsite QR code scanning using google code scanner
