@@ -105,6 +105,7 @@
 - Added bonus feature: 
 - different themes for the app changes the color scheme
 - Overhauled the Home UI
+- Added tag searching
 
 **Cameron**
 - Added profile pictures
