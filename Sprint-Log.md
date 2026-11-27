@@ -115,6 +115,8 @@
 - Campsite QR code scanning using google code scanner
 - Connected the QR scanner to campsite detail navigation
 - Added 5 automated tests for QR code parsing 
+- Implemented app policies and guidelines screen
+- added settings nav, back button and automated UI test
 
 **Jules**
 - Added messages list thats searchable by username
