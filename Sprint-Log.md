@@ -103,8 +103,8 @@
 - Added search sort
 - Finished 6 backlog tasks in total
 - Added bonus feature: 
-- different themes for the app
-- changes the color scheme
+- different themes for the app changes the color scheme
+- Overhauled the Home UI
 
 **Cameron**
 - Added profile pictures
