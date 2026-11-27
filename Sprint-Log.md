@@ -90,6 +90,10 @@
 - Added notification toggle in profile settings
 
 # Sprint 6
+**Amy**
+- Added notification logging for admins
+- Bug fixes
+
 **Kaiwen**
 - Added reviews and ratings:
 - Entrants can post a rating and optionally a review/comment
