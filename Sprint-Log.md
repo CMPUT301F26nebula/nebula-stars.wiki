@@ -127,6 +127,9 @@
 - Creating a reservation sends you a notification
 - Cancelling a reservation sends you a notification
 - Reservation notifications allow you to download a csv of the reservation details
+- Prevents user from reserving date a campsite was already reserved on
+- Lottery can be redrawn
+- Lottery is redrawn when someone declines
 
 **Anthony**
 - Campsite QR code scanning using google code scanner
