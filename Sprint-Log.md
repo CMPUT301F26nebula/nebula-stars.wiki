@@ -124,6 +124,9 @@
 - Added reservation date selector and campsite selector for winning lottery 
 - Adding making reservation from won lottery 
 - Part of the colour refactor
+- Creating a reservation sends you a notification
+- Cancelling a reservation sends you a notification
+- Reservation notifications allow you to download a csv of the reservation details
 
 **Anthony**
 - Campsite QR code scanning using google code scanner
