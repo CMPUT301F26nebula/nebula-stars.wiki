@@ -111,6 +111,11 @@
 - Added profile pictures
 - Found the problem with tests
 - Fixed not being banned if actively using app
+- Reused calendar to make an owner calendar with their campsites bookings.
+- created a list of reservations for owners that can be sorted by status.
+- Added a make admin button to user profile only for admins to see.
+- Made the QR code screen, the policies screens, and some reservation screens look nice.
+- Made a list of owned campsites.
 
 **Kady**
 - Added detailed user view
