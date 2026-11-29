@@ -92,7 +92,9 @@
 # Sprint 6
 **Amy**
 - Added notification logging for admins
-- Bug fixes
+- Fixed bugs relating to map rendering
+- Added map/location screen for campsites
+- Fixed multi-user editing bug with firebase
 
 **Kaiwen**
 - Added reviews and ratings:
