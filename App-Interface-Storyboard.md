@@ -1,1 +1,1 @@
-<img alt="storyboards-1" src="https://github.com/user-attachments/assets/6a4e3533-7e27-41ab-a093-7eaabe6e0e11" />
+<img alt="storyboards" src="https://github.com/user-attachments/assets/f6595975-2b26-4d76-8f06-61b2f2cce719" />
