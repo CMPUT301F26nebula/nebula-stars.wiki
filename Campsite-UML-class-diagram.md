@@ -38,6 +38,23 @@ These diagrams provide focused views of the relationships between the applicatio
 <img width="759" height="315" alt="07_ReservationRepository" src="https://github.com/user-attachments/assets/96524e65-a4c4-4815-b435-99b72e0f87db" />
 
 
+### Part 4 — UML Addendum (Latest Code Updates)
+
+The following class diagram supplements the existing UML images with changes made during the final development sprint
+
+#### Lottery Model Update
+
+```mermaid
+classDiagram
+    class Lottery {
+        +bookingDeadline: Long
+    }
+```
+
+The `bookingDeadline` attribute is a `Long` with a default value of `-1` in `Lottery.kt` on the `dev` branch.
+
+
+
 ### Part 4 — Architecture and Design Patterns
 
 **Repository Pattern:** STARS separates data-access operations from UI components. Repositories such as `CampsiteRepository`, `LotteryRepository`, `UserRepository`, and `ReservationRepository` manage the application's data.
