@@ -166,7 +166,6 @@
 - Fixed automated tests for app policies and settings, including navigation tags and repo dependecies
 - ran automated tests
 
-
 **Jules**
 - Added messages list thats searchable by username
 - Added user to user chats, entrants cannot message other entrants
