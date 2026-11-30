@@ -1,1 +1,1 @@
-<img alt="mockups" src="https://github.com/user-attachments/assets/19c65815-e261-41cf-8b3f-301578dfd2ac" />
+[mockups.drawio](https://github.com/user-attachments/files/35609806/mockups.drawio)
