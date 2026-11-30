@@ -108,6 +108,10 @@
 - different themes for the app changes the color scheme
 - Overhauled the Home UI
 - Added tag searching
+- Added colorblind themes
+- Added app text resizing
+- Added custom colorpicked theme
+- Updated CRC cards
 
 **Cameron**
 - Added profile pictures
