@@ -95,6 +95,7 @@
 - Fixed bugs relating to map rendering
 - Added map/location screen for campsites
 - Fixed multi-user editing bug with firebase
+- Added missing file-header and Kdoc documentation
 
 **Kaiwen**
 - Added reviews and ratings:
