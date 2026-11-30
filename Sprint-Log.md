@@ -115,9 +115,9 @@
 - Updated CRC cards
 
 **Cameron**
-- Added profile pictures
-- Found the problem with tests
-- Fixed not being banned if actively using app
+- Added profile pictures.
+- Found the problem with tests.
+- Fixed not being banned if actively using app.
 - Reused calendar to make an owner calendar with their campsites bookings.
 - created a list of reservations for owners that can be sorted by status.
 - Added a make admin button to user profile only for admins to see.
@@ -130,9 +130,10 @@
 - made delete user and ban owners remove everything including campsites and lottery entries. Sends notification when lottery deleted.
 - added booking deadline.
 - changed QR code scan to be directly from the campsites page.
-- added a loading circle for all pages
-- fixed many bugs. (thanks claude)
-- finished up the mockups and story boards
+- added a loading circle for all pages.
+- fixed many bugs. (thanks claude).
+- finished up the mockups and story boards.
+- fixed and created tests.
 
 **Kady**
 - Added detailed user view
