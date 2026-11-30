@@ -132,6 +132,9 @@
 - Prevents user from reserving date a campsite was already reserved on
 - Lottery can be redrawn
 - Lottery is redrawn when someone declines
+- Lottery owners can browse other owners to invite
+- Lottery owners can send invite notification which can be accepted to join as an owner
+- Notifications can be deleted
 
 **Anthony**
 - Campsite QR code scanning using google code scanner
