@@ -13,6 +13,45 @@ The diagrams below reflect the updated STARS application, including the reposito
 ### Navigation and Settings (Part 4)
 <img width="1200"  alt="22_Navigation_and_Settings" src="https://github.com/user-attachments/assets/bc967341-7b59-41a1-9074-790f2275ba66" />
 
+### Additional Part 4 Architecture Diagrams
+
+These diagrams provide focused views of the relationships between the application's repositories, reservations, lottery functionality, and notifications.
+
+#### Notifications and Lottery
+
+<img width="2366" height="668" alt="20_Notifications_and_Lottery" src="https://github.com/user-attachments/assets/86d244a7-a88d-4747-9c95-0fe8e56bd7ae" />
+
+
+#### Reservations and Owners
+<img width="2639" height="442" alt="21_Reservation_and_Owner" src="https://github.com/user-attachments/assets/2b829106-fe86-4512-af2e-2c8bdd935bd2" />
+
+
+
+#### Repository Architecture
+
+**User Repository**
+
+<img width="755" height="435" alt="04_UserRepository" src="https://github.com/user-attachments/assets/b7a3a8dc-5883-4851-ad32-83f3c9e855b4" />
+
+**Reservation Repository**
+
+<img width="759" height="315" alt="07_ReservationRepository" src="https://github.com/user-attachments/assets/96524e65-a4c4-4815-b435-99b72e0f87db" />
+
+
+### Part 4 — Architecture and Design Patterns
+
+**Repository Pattern:** STARS separates data-access operations from UI components. Repositories such as `CampsiteRepository`, `LotteryRepository`, `UserRepository`, and `ReservationRepository` manage the application's data.
+
+**Inheritance and Code Reuse:** Repository classes reuse functionality from shared abstract repository classes, including common data retrieval and update operations.
+
+**Separation of Concerns:** Data models such as `Campsite`, `Lottery`, `Reservation`, and `UserProfile` represent application data, while Jetpack Compose screens handle presentation and user interaction.
+
+**Dependency Relationships:** UI screens depend on repositories to retrieve and modify data. The UML diagrams show these dependencies using dashed arrows.
+
+**Component-Based UI:** Reusable Jetpack Compose functions help separate interface responsibilities across screens, dialogs, and shared components.
+
+These architectural approaches improve organization, maintainability, and code reuse.
+
 
 ### Original Campsite UML (Part 3)
 
