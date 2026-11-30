@@ -38,9 +38,10 @@ These diagrams provide focused views of the relationships between the applicatio
 <img width="759" height="315" alt="07_ReservationRepository" src="https://github.com/user-attachments/assets/96524e65-a4c4-4815-b435-99b72e0f87db" />
 
 
+
 ### Part 4 — UML Addendum (Latest Code Updates)
 
-The following class diagram supplements the existing UML images with changes made during the final development sprint
+The following diagrams supplement the existing UML images with changes made during the final development sprint.
 
 #### Lottery Model Update
 
@@ -53,7 +54,73 @@ classDiagram
 
 The `bookingDeadline` attribute is a `Long` with a default value of `-1` in `Lottery.kt` on the `dev` branch.
 
+#### Lottery Repository — New Functions
 
+```mermaid
+classDiagram
+    class LotteryRepository {
+        +joinLottery(lotteryId: String, userId: String) Boolean
+        +leaveLottery(lotteryId: String, userId: String) Unit
+        +acceptWinAndBook(lotteryId: String, reservation: Reservation) AcceptOutcome
+        +updateSettings(lottery: Lottery) Boolean
+        +removeUser(lotteryId: String, userId: String) Unit
+        +removeCampsiteFromLottery(lotteryId: String, campsiteId: String) Unit
+        +declineWin(lotteryId: String, userId: String) Unit
+    }
+
+    class AcceptResult {
+        <<enumeration>>
+        CONFIRMED
+        NOT_PENDING
+        DATES_TAKEN
+    }
+
+    class AcceptOutcome {
+        +result: AcceptResult
+        +takenDays: Set~Long~
+    }
+
+    LotteryRepository ..> AcceptOutcome : returns
+    AcceptOutcome --> AcceptResult : contains
+```
+
+`joinLottery`, `acceptWinAndBook`, `updateSettings`, `removeUser`, `removeCampsiteFromLottery`, and `declineWin` are Kotlin suspend functions. `AcceptResult` and `AcceptOutcome` are declared types associated with the lottery repository.
+
+#### Additional Repository and Utility Functions
+
+```mermaid
+classDiagram
+    class CampsiteRepository {
+        +saveOwnerEdits(campsite: Campsite, addedImages: List~String~, removedImages: List~String~) Unit
+        +removeImage(campsiteId: String, imageId: String) Unit
+    }
+
+    class ChatRepository {
+        +sendMessage(chat: Chat, message: Message) Unit
+    }
+
+    class CalendarReservation {
+        -dateKey(cal: Calendar) Int
+    }
+```
+
+`saveOwnerEdits` is a Kotlin suspend function. `dateKey` is private.
+
+#### Additional Top-Level Functions
+
+```mermaid
+classDiagram
+    class LoadingContentPlaceholderKt {
+        +LoadingCircle(modifier: Modifier) Unit
+    }
+
+    class UpdateLotteryScreenKt {
+        +scaleToFitWidth(designWidth: Dp) Modifier
+    }
+```
+
+`LoadingCircle` is a top-level `@Composable` function with a default modifier of `Modifier.fillMaxSize()`. `scaleToFitWidth` is a top-level extension function on `Modifier`. These file-level functions are grouped into UML elements for documentation purposes.
+  
 
 ### Part 4 — Architecture and Design Patterns
 
