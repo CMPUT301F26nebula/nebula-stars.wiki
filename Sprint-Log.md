@@ -142,6 +142,9 @@
 - Added 5 automated tests for QR code parsing 
 - Implemented app policies and guidelines screen
 - added settings nav, back button and automated UI test
+- Updated the main campsite UML class diagram to reflect the current STARS application
+- Added diagrams covering filtering, ratings, navigation, reservations, notifications, and repositories
+- Documented architecture and design patterns and published everything to the GitHub wiki
 
 **Jules**
 - Added messages list thats searchable by username
