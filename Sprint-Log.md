@@ -135,6 +135,8 @@
 - Lottery owners can browse other owners to invite
 - Lottery owners can send invite notification which can be accepted to join as an owner
 - Notifications can be deleted
+- Notifs to all admins only create one shared notif now
+- Reservation creation screen displays booking deadline
 
 **Anthony**
 - Campsite QR code scanning using google code scanner
