@@ -162,6 +162,10 @@
 - Updated the main campsite UML class diagram to reflect the current STARS application
 - Added diagrams covering filtering, ratings, navigation, reservations, notifications, and repositories
 - Documented architecture and design patterns and published everything to the GitHub wiki
+- Updated part 4 UML diagrams with new class functions, lottery attributes and repo methods
+- Fixed automated tests for app policies and settings, including navigation tags and repo dependecies
+- ran automated tests
+
 
 **Jules**
 - Added messages list thats searchable by username
