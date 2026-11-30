@@ -1,3 +1,21 @@
+
+## Part 4 — Updated UML Class Diagrams
+
+The diagrams below reflect the updated STARS application, including the repository architecture, campsite filtering and sorting, ratings, QR functionality, and related UI components.
+
+### Campsite Filtering, Sorting, and Ratings
+<img width="1200"  alt="23_Filtering_and_Ratings" src="https://github.com/user-attachments/assets/44e2990a-1b95-44fe-ae98-6a60d5e019a4" />
+
+### Complete Campsite UML (Part 4)
+
+<img width="1600"  alt="01_Campsite_UML_Part4" src="https://github.com/user-attachments/assets/c75bf34e-135a-4538-a93f-13bc45e11245" />
+
+### Navigation and Settings (Part 4)
+<img width="1200"  alt="22_Navigation_and_Settings" src="https://github.com/user-attachments/assets/bc967341-7b59-41a1-9074-790f2275ba66" />
+
+
+### Original Campsite UML (Part 3)
+
 <img width="1600" alt="CampsiteUML" src="https://github.com/user-attachments/assets/66d6291a-ae07-4624-8279-61a59fd05b34" />
 
 
