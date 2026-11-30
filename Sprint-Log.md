@@ -118,6 +118,16 @@
 - Added a make admin button to user profile only for admins to see.
 - Made the QR code screen, the policies screens, and some reservation screens look nice.
 - Made a list of owned campsites.
+- Owners can now send notifications and view their sent content.
+- Added a rules printout in the booking page so that you need to hit confirm with the rules in your face.
+- made notifications look a bit better.
+- re-organized the owner Home Screen a bit since it was getting cramped.
+- made delete user and ban owners remove everything including campsites and lottery entries. Sends notification when lottery deleted.
+- added booking deadline.
+- changed QR code scan to be directly from the campsites page.
+- added a loading circle for all pages
+- fixed many bugs. (thanks claude)
+- finished up the mockups and story boards
 
 **Kady**
 - Added detailed user view
